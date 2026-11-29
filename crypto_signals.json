@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-26T13:51:13.943516+00:00",
+  "generated_at": "2026-11-29T13:14:47.000837+00:00",
   "fund_amount": 100.0,
   "cash_reserve": 5.0,
   "regime": {
     "label": "bear",
     "size_mult": 0.5,
     "prob_bump": 0.03,
-    "reason": "trend below 50d avg (60868 < 74686)"
+    "reason": "trend below 50d avg (58847 < 73297)"
   },
   "learning": {
     "BTC-USD": {
